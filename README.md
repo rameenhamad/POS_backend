@@ -5,17 +5,14 @@ A scalable Django REST Framework backend for a POS and E-commerce platform with 
 ## Table of Contents
 
 - Features
-- Architecture
 - Tech Stack
 - Project Structure
-- Installation
+- Prerequisites
+- Backend Setup (DRF)
 - Environment Variables
-- Database Setup
-- Running the Project
 - API Documentation
-- Testing
+- Running Tests
 - Deployment
-- Security
 - Contributing
 - License
 
